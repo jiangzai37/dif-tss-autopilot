@@ -1,0 +1,17 @@
+{
+  "name": "dif-tss-autopilot",
+  "version": "1.1.0",
+  "private": true,
+  "description": "DIF 财务共享综合实训教学平台自动化 Skill（课件/练习/实验/财务共享核验）",
+  "bin": { "tss": "scripts/cli.js" },
+  "scripts": {
+    "check": "node scripts/check.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright-core": "^1.47.0"
+  }
+}
