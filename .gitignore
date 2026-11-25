@@ -1,0 +1,8 @@
+node_modules/
+.tss-autopilot/
+*.token
+*token.json
+cookies.txt
+.env
+shot*.png
+*.log
